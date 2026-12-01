@@ -81,7 +81,7 @@ RUN npm run build
 # ---------------------------------------------------------------------------
 # Stage 3 — Runtime
 # ---------------------------------------------------------------------------
-FROM php:8.5-apache@sha256:08af36df144462d84c7f16190557eec06cb9f656882685610b712a15eec54d46 AS runtime
+FROM php:8.6-apache@sha256:17e914da4f48db2a395f3a9e69206cd311b2d8dfdebc802477a31a69a246ecff AS runtime
 LABEL maintainer="Felix Geelhaar"
 LABEL org.opencontainers.image.authors="Felix Geelhaar"
 
