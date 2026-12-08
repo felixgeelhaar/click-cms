@@ -27,7 +27,7 @@ jobs:
 
       - name: Scan source, secrets, dependencies and infrastructure
         id: nox
-        uses: Nox-HQ/nox@0b56bd883d8db126a4711ae9a5c1eb5c8ac45c4b # v1.54.0
+        uses: Nox-HQ/nox@2161a915a082b65d3bb65a0d26b37c638f6a71f6 # v1.70.0
         with:
           version: '1.54.0'
           format: json,sarif
@@ -84,7 +84,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Set up Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           cache: npm
