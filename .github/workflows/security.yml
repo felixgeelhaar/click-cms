@@ -27,7 +27,7 @@ jobs:
 
       - name: Scan source, secrets, dependencies and infrastructure
         id: nox
-        uses: Nox-HQ/nox@0b56bd883d8db126a4711ae9a5c1eb5c8ac45c4b # v1.54.0
+        uses: Nox-HQ/nox@866635a6e72169706a24f5b0f9017fc892d91b9c # v1.71.0
         with:
           version: '1.54.0'
           format: json,sarif
@@ -59,7 +59,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Set up PHP and Composer
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
         with:
           php-version: '8.5'
           coverage: none
@@ -84,7 +84,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Set up Node
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           cache: npm
